@@ -10,15 +10,17 @@ After generating the combined VCF (n=78) and filtering for Neafsey's paralogs an
 - MQRankSum - This is the u-based z-approximation from the Mann-Whitney Rank Sum Test for mapping qualities (reads with ref bases vs. those with the alternate allele). Note that the mapping quality rank sum test can not be calculated for sites without a mixture of reads showing both the reference and alternate alleles, i.e. this will only be applied to heterozygous calls. –GATK DOcumentation
 - ReadPosRankSum - This is the u-based z-approximation from the Mann-Whitney Rank Sum Test for the distance from the end of the read for reads with the alternate allele. If the alternate allele is only seen near the ends of reads, this is indicative of error. Note that the read position rank sum test can not be calculated for sites without a mixture of reads showing both the reference and alternate alleles, i.e. this will only be applied to heterozygous calls. –GATK Documentation
 
-Plots of the distributions can be viewed here: 
+Plots of the distributions can be viewed here: (link to a github.io page??)
+
+As we can see, for most of these quality criteria, there is a clear value below or above which we should make a quality cut. I will filter out all SNP entries with values:
+
+- QD < ??
+- FS > 10
+- MQ < 60
+- MQRankSum < -5
+- ReadPosRankSum < -5
 
 ####Our Criteria:
-1. Consensus Quality (CQ), SNP Quality (SQ), and Minimum Map Quality (MMQ). CQ and SQ seem to be outputs specific to `samtools`, which they used for variant calling. Since we're using `BWA-MEM` + `GATK`, our variant calls are probably cleaner. Nonetheless, we should filter for quality too. In general, they plotted the distribution of these quality scores and drew a cutoff at the inflection point (if any existed). After filtering, they rechecked their results to ensure that filtering did not introduce any nucleotide bias, uniqueness score skewing, etc. want to do QD < X, FS > X, MQ < X, MQRankSum < X, ReadPosRankSum < X. Use inflection points.
 2. Rare Allele Filtering - check - occurs in 1% of all reads OR occurs in at least 10 reads in one sample.
 3. Coverage Filtering - check. We also want to filter out SNPs that don't have >5? fold coverage in x% of our samples.
-4. Uniqueness Filtering - nope
-5. Missingness Filtering - check
-6. Hyperheterozygosity Filtering - nope
-
-
-
+4. Need to look at coverage/quality in coding regions vs intergenic regions
