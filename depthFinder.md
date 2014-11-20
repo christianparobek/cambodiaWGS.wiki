@@ -11,3 +11,5 @@ We need to determine depth over SNPs that occur in coding regions vs depth over 
         # Get only VCF entries in combined.pass.vcf that are in exons
     bedtools intersect -v -a combined.pass.vcf -b PlasmoDB-10.0_PvivaxSal1_exons.gff > combined.nonexons.vcf
         # Get only VCF entries in combined.pass.vcf that are outside exons
+
+When you add the number of lines in the exon file to the lines in the non-exon file, it sums to greater than the number of lines in the original `VCF`. This is because in the `GFF` file there are overlapping exons on opposite strands, and this makes a small handful of SNPs (~36) appear in the within-exon-SNP file twice.
