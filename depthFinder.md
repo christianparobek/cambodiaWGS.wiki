@@ -1,7 +1,8 @@
 We need to determine depth over SNPs that occur in coding regions vs depth over SNPs that occur in non-coding regions. Why? [Manske et al.](http://www.nature.com/nature/journal/v487/n7407/extref/nature11174-s1.pdf) found that in their 825 _P. falciparum_ samples they had much greater depth over their coding SNPs vs their non-coding SNPs (~4x difference). We suspect the difference will not be as pronounced for us. However, we need to look.
 
-    grep "exon\|##" PlasmoDB-10.0_PvivaxSal1.gff | head -n -1 > PlasmoDB-10.0_PvivaxSal1_exons.gff
+    grep "exon\|##" PlasmoDB-10.0_PvivaxSal1.gff | grep -v "gene" | head -n -1 > PlasmoDB-10.0_PvivaxSal1_exons.gff
         # Make an exon-only GFF file (includes header)
+        # Grep out any gene entries that slipped in because they had "exon" in their description
         # Remove the last line of the file, since it starts with '##' 
     grep "PASS\|^#" combined.qual.vcf > combined.pass.vcf
         # combined.qual.vcf has ~250K SNP entries with filtering flags
