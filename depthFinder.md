@@ -6,4 +6,7 @@ We need to determine depth over SNPs that occur in coding regions vs depth over 
     grep "PASS\|^#" combined.qual.vcf > combined.pass.vcf
         # combined.qual.vcf has ~250K SNP entries with filtering flags
         # We need to select only the 'PASS'ing entries (and the header)
-    
+    bedtools intersect -a combined.pass.vcf -b PlasmoDB-10.0_PvivaxSal1_exons.gff > combined.exons.vcf
+        # Get only VCF entries in combined.pass.vcf that are in exons
+    bedtools intersect -v -a combined.pass.vcf -b PlasmoDB-10.0_PvivaxSal1_exons.gff > combined.nonexons.vcf
+        # Get only VCF entries in combined.pass.vcf that are outside exons
