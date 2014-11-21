@@ -20,10 +20,6 @@ As we can see, for most of these quality criteria, there is a clear value below 
 - MQRankSum < -5
 - ReadPosRankSum < -5
 
-This leaves us with ~104K SNPs. In addition to this, we need to filter on three more criteria:
+I will also apply covreage filtering: removing all SNPs that don't have >=10x coverage in >=80% of our samples. I believe this gets rid of ~2K SNPs. We also wanted to filter out the super-rare alleles and keep only alleles that have 1% MAF across all samples or at least 10 supporting reads in one sample. However, it looks like all passing entries have at least 1% MAF, so everything passes this filter. This leaves us with ~102K SNPs. 
 
-1. Withon-exon SNP coverage depth vs outside-exon SNP coverage depth. Fortunately, for _P. vivax_ it's about the same either way. See [depthFinder](https://github.com/christianparobek/cambodiaWGS/wiki/depthFinder).
-2. Rare Allele Filtering - A SNP should occur in 1% of all reads OR occurs in at least 10 reads in one sample. It turns out all SNPs have MAF > 1%. So I guess everything passes this filter?
-3. Coverage Filtering - We need to filter out SNPs that don't have >=5x coverage in >=80% of our samples. This step got rid of ~2K SNPs.
-
-I guess this means we're done filtering? We have 102K high-quality SNPs.
+Finally, let's look at withon-exon SNP coverage depth vs outside-exon SNP coverage depth. Fortunately, for _P. vivax_ it's about the same either way. See [depthFinder](https://github.com/christianparobek/cambodiaWGS/wiki/depthFinder).
