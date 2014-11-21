@@ -14,13 +14,14 @@ Plots of the distributions can be viewed here: (link to a github.io page??)
 
 As we can see, for most of these quality criteria, there is a clear value below or above which we should make a quality cut. I will filter out all SNP entries with values:
 
-- QD < ??
+- QD < 5
 - FS > 10
 - MQ < 60
 - MQRankSum < -5
 - ReadPosRankSum < -5
 
-####Our Criteria:
-2. Rare Allele Filtering - check - occurs in 1% of all reads OR occurs in at least 10 reads in one sample.
-3. Coverage Filtering - check. We also want to filter out SNPs that don't have >5? fold coverage in x% of our samples.
-4. Need to look at coverage/quality in coding regions vs intergenic regions
+This leaves us with ~104K SNPs. In addition to this, we need to filter on three more criteria:
+
+1. Withon-exon SNP coverage depth vs outside-exon SNP coverage depth. Fortunately, for _P. vivax_ it's about the same either way. See [depthFinder](https://github.com/christianparobek/cambodiaWGS/wiki/depthFinder).
+2. Rare Allele Filtering - A SNP should occur in 1% of all reads OR occurs in at least 10 reads in one sample.
+3. Coverage Filtering - We need to filter out SNPs that don't have >=5x coverage in >=80% of our samples.
