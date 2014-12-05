@@ -9,3 +9,5 @@ We want to filter out the samples with lowest coverage. It would be nice if we c
 - OM125
 - OM303 
 - OM325
+
+From now on, I'll call these "good69" and I'll call the original set "all 78".
