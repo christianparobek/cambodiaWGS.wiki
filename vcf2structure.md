@@ -5,11 +5,12 @@ Fortunately, this incredible software called [`PGDSpider`](http://www.cmpg.unibe
 For this conversion, I used the GUI mode because it walks you through making the required `.spid` file.
 
 Although `PGDSpider` is awesome, it's not perfect. It converted our VCF file to STRUCTURE format, but it did not incorporate population information, instead naming all populations "1". To fix this problem, I made an `awk` script:
->     awk '{OFS = "\t"}
+>     gawk '{OFS = "\t"}
 	   {if ($1 ~ /OM/) $2="1"}
 	   {if ($1 ~ /BB/) $2="2"}
 	   {if ($1 ~ /KP/) $2="3"}
-	   {print}' scratch.struct > scratch2.struct
+	   {print}' scratch.struct > scratch.pop.struct
               # change OM -> 1, BB -> 2, KP -> 3
+              # awk has limit on number of fields, so use gawk
 
 I also need to double check a few SNP values from the STRUCTURE file to make sure that they match the SNP values found in the VCF files.
