@@ -9,8 +9,9 @@ Although `PGDSpider` is awesome, it's not perfect. It converted our VCF file to 
 	   {if ($1 ~ /OM/) $2="1"}
 	   {if ($1 ~ /BB/) $2="2"}
 	   {if ($1 ~ /KP/) $2="3"}
-	   {print}' scratch.struct > scratch.pop.struct
+	   {print}' scratch.struct | sed -e 's/ [ ]*/\t/g' > scratch.pop.struct
               # change OM -> 1, BB -> 2, KP -> 3
               # awk has limit on number of fields, so use gawk
+              # the sed command replaces all spaces with tabs
 
 I also need to double check a few SNP values from the STRUCTURE file to make sure that they match the SNP values found in the VCF files.
