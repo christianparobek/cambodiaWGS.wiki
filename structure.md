@@ -5,4 +5,4 @@ The _Rmpi_ package is a dependency, and it's already installed on Kure. I instal
 > install.packages("ParallelStructure", repos="http://R-Forge.R-project.org")    
 > (.packages()) ## use this to see which packages are installed
 
-This installed _ParallelStructure_ to the /R folder in my home directory.
+This installed _ParallelStructure_ to the ~/R directory on Kure.
