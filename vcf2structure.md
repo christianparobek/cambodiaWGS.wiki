@@ -9,7 +9,7 @@ Although `PGDSpider` is awesome, it's not perfect. It converted our VCF file to 
 	   {if ($1 ~ /OM/) $2="1"}
 	   {if ($1 ~ /BB/) $2="2"}
 	   {if ($1 ~ /KP/) $2="3"}
-	   {print}' scratch.struct | sed -e 's/ [ ]*/\t/g' > scratch.pop.struct
+	   {print}' good69.pass.str | sed -e 's/ [ ]*/\t/g' > 81k.str
               # change OM -> 1, BB -> 2, KP -> 3
               # awk has limit on number of fields, so use gawk
               # the sed command replaces all spaces with tabs
