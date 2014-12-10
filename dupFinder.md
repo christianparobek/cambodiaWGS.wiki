@@ -1,0 +1,1 @@
+Derrick is run his tandem repeat / duplication identifier on BabyBib... I sent him the read-deduplicated BAMs and the PvSAL1_v10.0 genome for him to do the work with.
