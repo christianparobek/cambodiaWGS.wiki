@@ -1,19 +1,14 @@
-To speed up the `structure` analysis, I want to parallelize it on Kure. 
+To speed up the `structure` analysis, I want to parallelize it on Kure. Mike and Sandeep installed it as a module on 09-Dec-2014.
 
 Musings about `structure`:
 
-1. The Bayesian approach used in `structure v1.0` assumed there was no LD between markers. In our data, many of our markers may be weakly (or even strongly!) linked. Fortunately, `structure v2.0` is able to account for linked loci. Need to figure out how to turn this on. Here is the [manual](http://pritchardlab.stanford.edu/structure_software/release_versions/v2.3.4/structure_doc.pdf). Should try with ADMIXTURE model first, as the documentation says this is a good place to start for most analyses. Should try using a LINKAGE model? This model is does not deal with tightly linked data... but they say it performs better than the original ADMIX model for studying admixed populations... but it says we need to provide a genetic map for using this model. Should try with and without LOCPRIOR + LOCISPOP. Want to try out GENSBACK and MIGPRIOR too??? According to the documentation, definitely use LOCPRIOR (low false positive rate of detecting structure), but use without LOCPRIOR first. LOCPRIOR is incompatible with the linkage model. USEPOPINFO can detect migrants or hybrids if there are strong differences between our populations. Before running USEPOPINFO, need to run without population information (i.e. run without LOCPRIOR) to make sure that the genetic structure is in rough agreement with the location-based structure. If I do use this model, I will have to set a value for MIGPRIOR as well.
-2. How many burn-in steps and MCMC replicates to run? Need to run burn-ins until parameters converge?
-3. Do I need to do anything about estimating a recombination rate?
-4. Maybe want to play around with correlated and uncorrelated allele frequencies?
-
-
-
-hope to use the [_ParallelStructure_](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0070651) package for `R`. It allows subsetting and distribution across multiple processors. More specific documentation [here](http://parallstructure.r-forge.r-project.org/ParallelStructure.pdf).
-
-The _Rmpi_ package is a dependency, and it's already installed on Kure. I installed _ParallelStructure_ on Kure using:
-
-> install.packages("ParallelStructure", repos="http://R-Forge.R-project.org")    
-> (.packages()) ## use this to see which packages are installed
-
-This installed _ParallelStructure_ to the ~/R directory on Kure.
+1. Here is the [manual](http://pritchardlab.stanford.edu/structure_software/release_versions/v2.3.4/structure_doc.pdf).
+2. The Bayesian approach used in `structure v1.0` assumed there was no LD between markers. In our data, many of our markers may be weakly (or even strongly!) linked. Fortunately, `structure v2.0` is able to account for linked loci. 
+3. Documentation recommends starting out by using the ADMIXTURE model. It is enabled by default, in _extraparams_.
+4. According to the documentation, definitely use LOCPRIOR (low false positive rate of detecting structure), but use without LOCPRIOR first. Will want to use the LOCISPOP to make my life easier.
+5. If the genetic population structure predicted without LOCPRIOR matches the structure of the collection sites, then I can enable USEPOPINFO to detect migrants or hybrids. If the genetics don't match the location data, then maybe I shouldn't use USEPOPINFO. If I use USEPOPINFO, I'll have to set a value for MIGPRIOR as well.
+6. Should I try the LINKAGE model? This model is does not deal with tightly linked data, but they say it performs better than the original ADMIX model for studying admixed populations. Downside is that we need to provide a genetic map for using this model. Also, it's not compatible with the LOCPRIOR.
+7. What is GENSBACK and should we be using it?
+8. How many burn-in steps and MCMC replicates to run? Need to run burn-ins until parameters converge?
+9. Do I need to do anything about estimating a recombination rate?
+10. Maybe want to play around with correlated and uncorrelated allele frequencies?
