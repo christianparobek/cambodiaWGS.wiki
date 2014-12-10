@@ -8,6 +8,7 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [variantFiltering](https://github.com/christianparobek/cambodiaWGS/wiki/variantFiltering) - modeled loosely after [Manske et al](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
 
 ###Population Differentiation:
-* [vcf2structure](https://github.com/christianparobek/cambodiaWGS/wiki/vcf2structure) - VCF file format must be converted to STRUCTURE format for both `STRUCTURE` and `adegenet` analysis.
+* [vcf2structure](https://github.com/christianparobek/cambodiaWGS/wiki/vcf2structure) - VCF file format must be converted to `STRUCTURE` format for both `STRUCTURE` and `adegenet` analysis.
 * [`STRUCTURE`](https://github.com/christianparobek/cambodiaWGS/wiki/STRUCTURE)
 * [`PCA`](https://github.com/christianparobek/cambodiaWGS/wiki/PCA)
+* [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
