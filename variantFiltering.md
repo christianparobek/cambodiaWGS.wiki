@@ -24,8 +24,6 @@ As we can see, for most of these quality criteria, there is a clear value below 
 - MQRankSum < -5
 - ReadPosRankSum < -5
 
-This leaves us with 82,281 variants. Also want to filter out the super-rare alleles and keep only alleles that have 1% MAF across all samples or at least 10 supporting reads in one sample. However, it looks like all passing entries have at least 1% MAF, so everything passes this filter. As a last filter, keep only the biallelic SNPs.... this leaves us with 81,835 variants.
+This leaves us with 82,281 variants. Also want to filter out the super-rare alleles and keep only alleles that have 1% MAF across all samples or at least 10 supporting reads in one sample. However, it looks like all passing entries have at least 1% MAF, so everything passes this filter. As a last filter, keep only the biallelic SNPs.... this leaves us with 81,835 variants. At least one of the triallelic SNPs I glanced at in IGV looked believable, but we need to take them out since many programs only consider biallelics.
 
 Finally, let's look at withon-exon SNP coverage depth vs outside-exon SNP coverage depth. Fortunately, for _P. vivax_ it's about the same either way. See [depthFinder](https://github.com/christianparobek/cambodiaWGS/wiki/depthFinder).
-
-We have a few hundred triallelic SNPs in here, but at least one of them (very near the front of chr1) looks totally believable. So leave these in for now, until I figure out I should have taken them out.
