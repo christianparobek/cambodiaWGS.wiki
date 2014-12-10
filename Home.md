@@ -10,5 +10,5 @@ I will document my analysis through this wiki. The associated scripts (and resul
 ###Population Differentiation:
 * [vcf2structure](https://github.com/christianparobek/cambodiaWGS/wiki/vcf2structure) - VCF file format must be converted to `STRUCTURE` format for both `STRUCTURE` and `adegenet` analysis.
 * [`structure`](https://github.com/christianparobek/cambodiaWGS/wiki/STRUCTURE)
-* [`adegenet`](https://github.com/christianparobek/cambodiaWGS/wiki/PCA)
+* [`adegenet`](https://github.com/christianparobek/cambodiaWGS/wiki/adegenet)
 * [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
