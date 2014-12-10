@@ -14,4 +14,14 @@ Although `PGDSpider` is awesome, it's not perfect. It converted our VCF file to 
               # awk has limit on number of fields, so use gawk
               # the sed command replaces all spaces with tabs
 
-I also need to double check a few SNP values from the STRUCTURE file to make sure that they match the SNP values found in the VCF files.
+I also need to double check a few SNP values from the STRUCTURE file to make sure that they match the SNP values found in the VCF files. I did, and it seems that PGDSpider is getting the calls right.
+
+Now, need to subsample the SNPs. Use this simple `bash` script:
+>     string=`shuf -i 3-81837 -n 10000 | tr '\n' ','`
+        # select 10k random numbers in the range 3-XXXXX
+        # return a comma-separated list, rather than a \n-separated list
+    string1=${string::-1}
+        # remove the trailing comma behind the 10000th variant
+    cut -f 1,2,$string1 81k.str > 10k.str
+        # grab the 1st, 2nd, and 10000 sampled columns
+        # conveniently returns the sampled SNPs in order
