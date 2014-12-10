@@ -9,6 +9,6 @@ Musings about `structure`:
 5. If the genetic population structure predicted without LOCPRIOR matches the structure of the collection sites, then I can enable USEPOPINFO to detect migrants or hybrids. If the genetics don't match the location data, then maybe I shouldn't use USEPOPINFO. If I use USEPOPINFO, I'll have to set a value for MIGPRIOR as well.
 6. Should I try the LINKAGE model? This model is does not deal with tightly linked data, but they say it performs better than the original ADMIX model for studying admixed populations. Downside is that we need to provide a genetic map for using this model. Also, it's not compatible with the LOCPRIOR.
 7. What is GENSBACK and should we be using it?
-8. How many burn-in steps and MCMC replicates to run? Need to run burn-ins until parameters converge?
+8. How many burn-in steps and MCMC replicates to run? Need to run burn-ins until parameters converge? Here is a somewhat useful [tutorial](http://pritchardlab.stanford.edu/software/timelapse.html). Looks like alpha starts at 1.0 and we want it to drop way below that (0.02ish?) before we can say the program has converged.
 9. Do I need to do anything about estimating a recombination rate?
 10. Maybe want to play around with correlated and uncorrelated allele frequencies?
