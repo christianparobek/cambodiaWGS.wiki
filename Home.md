@@ -12,3 +12,4 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [`structure`](https://github.com/christianparobek/cambodiaWGS/wiki/STRUCTURE)
 * [`adegenet`](https://github.com/christianparobek/cambodiaWGS/wiki/adegenet)
 * [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
+* Derrick's [dupFinder](https://github.com/christianparobek/cambodiaWGS/wiki/dupFinder)
