@@ -6,10 +6,10 @@ Want to compare our genomes to ALL previously published _P. vivax_ genomes. As f
  * [Brazil I](http://www.ebi.ac.uk/ena/data/view/SRR332569) - SRR332569
  * [India VII](http://www.ebi.ac.uk/ena/data/view/SRR332913) - SRR332913
 * [Chan 2012, PLoS NTDs](http://www.ncbi.nlm.nih.gov/pubmed/22970335)
- * [Madagascar 8](http://www.ebi.ac.uk/ena/data/view/SRR570031) - SRR570031
  * [Cambodia 8](http://www.ebi.ac.uk/ena/data/view/SRR572648) - SRR572648
- * [Cambodia 127](http://www.ebi.ac.uk/ena/data/view/SRR572649) - SRR572649
  * [Cambodia 15](http://www.ebi.ac.uk/ena/data/view/SRR572650) - SRR572650
+ * [Cambodia 127](http://www.ebi.ac.uk/ena/data/view/SRR572649) - SRR572649
+ * [Madagascar 8](http://www.ebi.ac.uk/ena/data/view/SRR570031) - SRR570031
  * [Madagascar 15](http://www.ebi.ac.uk/ena/data/view/SRR828416) - SRR828416
  * [Madagascar 19](http://www.ebi.ac.uk/ena/data/view/SRR572651) - SRR572651
  * [Belem](http://www.ebi.ac.uk/ena/data/view/SRR575087) - SRR575087 (monkey adapted)
