@@ -13,3 +13,4 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [`adegenet`](https://github.com/christianparobek/cambodiaWGS/wiki/adegenet) - this is for PCA in `R`
 * [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
 * Derrick's [dupFinder](https://github.com/christianparobek/cambodiaWGS/wiki/dupFinder)
+* getting [otherPops](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops)
