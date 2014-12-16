@@ -1,4 +1,5 @@
 Jeff wanted to know whether our `GATK` quality filtering pipeline is throwing out SNPs at sites that have two alleles in MOI > 1 samples. This could get rid of truly informative sites. So, do two things:
 
 1. Think through the GATK filtering pipeline. What does it do with variant sites that have two different nucleotides in a single clinical isolates (i.e. have MOI > 1)?
-2. Somehow use `estMOI` or similar to determine what the polyclonality of our samples is. This is kind of circular because such programs rely on me providing it a list of SNPs I already called at which to perform the MOI analysis. 
+2. Somehow use `estMOI` or similar to determine what the polyclonality of our samples is. This is kind of circular because such programs rely on me providing it a list of SNPs I already called at which to perform the MOI analysis.
+3. I'm unhappy with approach #2, above, since it is dependent on the variant-calling process itself. So I think the best option is to use a variant-calling-independent way of determining MOI to stratify samples into monoclonal- and polyclonal-isolate pools, then run the VCF calling and population genetics on those two pools to ensure that we're getting the same results. If the result is the same, then we'll accept the 81K SNPs that we have now.
