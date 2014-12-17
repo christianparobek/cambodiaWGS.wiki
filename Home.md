@@ -3,7 +3,7 @@
 I will document my analysis through this wiki. The associated scripts (and results?) will be kept in this repo.
 
 ###Steps to good SNP-call data:
-* variantCalling - documented as part of the gatk_pipeline repo.
+* [variantCalling](https://github.com/christianparobek/cambodiaWGS/wiki/variantCalling) - documented as part of the gatk_pipeline repo and the `HaplotypeCaller` updates are documented here.
 * [weakestLinks](https://github.com/christianparobek/cambodiaWGS/wiki/weakestLink) - remove the lowest-coverage samples prior to downstream analysis. Gives us a shot at getting full haplotypes for all SNPs.
 * [variantFiltering](https://github.com/christianparobek/cambodiaWGS/wiki/variantFiltering) - modeled loosely after [Manske et al](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
 
