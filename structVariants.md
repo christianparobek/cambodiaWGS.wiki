@@ -1,0 +1,1 @@
+Might want to use this [probabilistic SV-calling program](https://twitter.com/genomebiology/status/549631469803421696) from Aaron Quinlan's lab.
