@@ -8,4 +8,6 @@ So here's the thing: Recluster the _pvmsp1_ reads that Deen sequenced and Nick M
 
 The other option is to do _Fws_ for SNPs.
 
-Wondering whether using GATK's `HaplotypeCaller` is a better option than `UnifiedGenotyper`. `HaplotypeCaller` is now recommended for calling any ploidy (they call it omniploidy). However, [this](https://www.broadinstitute.org/gatk/guide/tagged?tag=haploid) comment suggests that `HC` will not work with mixed ploidy across samples, which is really what we're going for.
+Wondering whether using GATK's `HaplotypeCaller` is a better option than `UnifiedGenotyper`. `HaplotypeCaller` is now recommended for calling any ploidy (they call it omniploidy). However, [this](https://www.broadinstitute.org/gatk/guide/tagged?tag=haploid) comment suggests that `HC` will not work with mixed ploidy across samples, which is really what we're going for. Nevertheless, Dan Neafsey told us that HC _could_ be better for calling in mixed isolates:
+
+> GATK haplotypecaller might do a better job in mixed samples than Unified Genotyper, particularly for SNP-dense regions. I haven't seen HC dramatically outperform UG on simple single infection samples, but it could shine with mixtures. That's also on my list of things to try someday. 
