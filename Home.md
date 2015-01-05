@@ -14,3 +14,4 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
 * Derrick's [dupFinder](https://github.com/christianparobek/cambodiaWGS/wiki/dupFinder)
 * getting [otherPops](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops)
+* [Structural Variant Analysis](https://github.com/christianparobek/cambodiaWGS/wiki/structVariants)
