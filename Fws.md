@@ -1,3 +1,13 @@
-Complexity of Infections....
+We can use Fws to assess the multiplicity of infection from _P. falciparum_ and _P. vivax whole-genome data. For more info on Fws, see [here](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
 
-To be continued
+Because the Fws metric was introduced without an associated tool for calculating it, I had to program it myself in `R`.
+
+An initial look at our _P. falciparum_ and _P. vivax_ genomes (post depth filtering and quality filtering, but still haven't received our last batch of _P. falciparum_ genome data) reveals that P. vivax infections are much more complex than P. falciparum infections, with only 7/41 multiclonal _P.falciparum_ infections and ~40/69 _P. vivax_ infections... and remember we purposfully chose MOI=1 _P. vivax_ infections as much as possible to WGS at the outset of this project.
+
+This big difference could perhaps be due to two things: 
+
+1. Decreased read depth in the _P. falciparum_ samples compared to the _P. vivax_ samples?
+2. Most _P. falciparum_ variants that pass filter fall in genes, which is not as much the case for _P. vivax_?
+
+How could I test these hypotheses?
+
