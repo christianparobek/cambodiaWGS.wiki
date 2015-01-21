@@ -6,8 +6,8 @@ An initial look at our _P. falciparum_ and _P. vivax_ genomes (post depth filter
 
 This big difference could perhaps be due to two things: 
 
-1. Decreased read depth in the _P. falciparum_ samples compared to the _P. vivax_ samples?
-2. Most _P. falciparum_ variants that pass filter fall in genes, which is not as much the case for _P. vivax_?
+1. **Decreased read depth in the _P. falciparum_ samples compared to the _P. vivax_ samples?** Need to test this... is there a correlation between sample coverage and Fws?
+2. **Most _P. falciparum_ variants that pass filter fall in genes, which is not as much the case for _P. vivax_?** While _P. falciparum_ is enriched for coverage over exons and depleted for coverage over non-coding regions, this effect is roughly seen even when you just examine the non-coding regions.
 
 How could I test these hypotheses?
 
