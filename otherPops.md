@@ -19,6 +19,7 @@ Want to compare our genomes to ALL previously published _P. vivax_ genomes. As f
  * AMRU
  * Chesson
  * Indo
+* And now Jane Carlton and company have uploaded 175 _P. vivax_ genomes to SRA, [link here](http://www.ncbi.nlm.nih.gov/bioproject/240534). Of these, maybe 164 of the genomes are actually available. To get these, I downloaded the SRAToolkit, and dumped the binaries in my `~/bin` directory. NCBI/SRA are such a pain to get data from... may have to use `python` package `BeautifulSoup` to parse the webpages and get the data...
 
 To `ftp` the Broad files:
 
