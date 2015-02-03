@@ -15,3 +15,6 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * Derrick's [dupFinder](https://github.com/christianparobek/cambodiaWGS/wiki/dupFinder)
 * getting [otherPops](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops)
 * [Structural Variant Analysis](https://github.com/christianparobek/cambodiaWGS/wiki/structVariants)
+
+###Selective Sweeps:
+* [hapFLK](https://forge-dga.jouy.inra.fr/projects/hapflk) - Andrew found this and recommended. Looks like it is sensitive and specific for sweeps even in complicated demographic backgrounds, because it makes extended haplotypes, then does Fst on those, somehow.
