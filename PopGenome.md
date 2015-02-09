@@ -14,6 +14,10 @@ Hitchiking events can "greatly reduce differentiation among subdivided populatio
 
 1. _P. vivax_ is better at recombining with broadly dispersed isolates.
 2. Hitchiking events keep differentiation between subpopulations low. Implication would be that there are more hitchiking events in _P. vivax_ than in _P. falciparum_. Does "background selection" have some light to shed on this?
+3. Gates & WHO anti-ART-R interventions have reduced _P. falciparum_'s ability to recombine and has fractured this population into subpopulations while it has not had the same effect on _P. vivax_ in Cambodia.
+4. There are different genetic backgrounds in Cambodian _P. falciparum_ that are being maintained for whatever reason (ART-R?), whereas that's not the case for _P. vivax_.
 
 
 Since we have the first sympatric whole-genome datasets, we could maybe test out some of these hypotheses to figure out what the truth is.
+
+For all of our gene- and exon-wise tests, is the fact that we have MOI>1 in many samples a big problem? If it calculates stats (Tajima's D, Fst) by allele, then could these MOI>1 samples be introducing false alleles into the population? SNP-by-SNP, MOI>1 is not a problem. But maybe it is gene-by-gene?
