@@ -23,4 +23,4 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [hapFLK](https://forge-dga.jouy.inra.fr/projects/hapflk) - Andrew found this and recommended. Looks like it is sensitive and specific for sweeps even in complicated demographic backgrounds, because it makes extended haplotypes, then does Fst on those, somehow.
 
 ###Cool Images:
-* [circos](https://github.com/christianparobek/cambodiaWGS/wiki/circos)
+* [`circos`](https://github.com/christianparobek/cambodiaWGS/wiki/circos) - Cool, `perl`-based circular image maker.
