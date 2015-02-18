@@ -38,4 +38,4 @@ Results were still difficult to interpret, but it seems like we don't have any s
 * k=1-10
 * 9289 SNPs
 
-With LOCPRIOR=FALSE, `StructureHarvester` predicts 5 populations (by delta K). Not sure what turning on LOCPRIOR=TRUE will do.
+With LOCPRIOR=FALSE, `StructureHarvester` predicts 5 populations (by delta K). Not sure what turning on LOCPRIOR=TRUE will do. It looks like it makes things messy. With LOCPRIOR=FALSE, K was clearly 5, but with LOCPRIOR=TRUE it muddies the waters quite a bit. So, since we clearly have structure within populations (OM), I vote that we use LOCPRIOR=FALSE.
