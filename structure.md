@@ -11,7 +11,7 @@ Musings about `structure`:
 7. How many burn-in steps and MCMC replicates to run? Need to run burn-ins until parameters converge? Here is a somewhat useful [tutorial](http://pritchardlab.stanford.edu/software/timelapse.html). Looks like alpha starts at 1.0 and we want it to drop way below that (0.02ish?) before we can say the program has converged.
 8. Maybe want to play around with correlated and uncorrelated allele frequencies?
 
-####Intial Results (12 Dec 2014)
+####Intial Results (12 Dec 2014) - _P. vivax_
 I first did a small handful of runs:
 
 * ADMIX=TRUE
@@ -27,3 +27,15 @@ The results were messy and incomprehensible. So we decided to try the following:
 * reps=20
 * k=1-10
 * 10k sampled SNPs
+
+Results were still difficult to interpret, but it seems like we don't have any structure.
+
+####_P. falciparum_ results (17 Feb 2015; data not done yet, only 9289 SNPs and 41 samples)
+
+* ADMIX=TRUE
+* LOCPRIOR=FALSE (n=20) and TRUE (n=20)
+* reps=20
+* k=1-10
+* 9289 SNPs
+
+With LOCPRIOR=FALSE, `StructureHarvester` predicts 5 populations (by delta K). Not sure what turning on LOCPRIOR=TRUE will do.
