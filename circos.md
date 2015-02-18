@@ -7,3 +7,6 @@ At the very least, would like to visualize:
 3. Polymorphism?
 4. Selective Sweeps?
 5. 
+
+This is a really nice picture: http://www.nature.com/ng/journal/v46/n11/fig_tab/ng.3098_F1.html
+Maybe we could represent linkage blocks on the circos plot somehow?
