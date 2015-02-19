@@ -1,0 +1,1 @@
+Self-fertilization causes faster loss of rare alleles. Pf, probably self fertilizes more, leading to faster loss of rare alleles. http://www.sciencedirect.com/science/article/pii/S1617138104700370
