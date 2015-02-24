@@ -52,3 +52,9 @@ And to `ftp` the Cleveland Clinic files:
     wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR828/SRR828416/SRR828416_2.fastq.gz
     wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR828/SRR828528/SRR828528_1.fastq.gz
     wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR828/SRR828528/SRR828528_2.fastq.gz
+
+Make symlinks to all my files. Rename:
+
+* Neafsey -> 2012-09-01, when their Nature Genetics paper was published
+* Chan -> 2012-09-06, when their PLoS NTD paper was published
+* Carlton -> 2015-01-01, roughly when I found out about their dataset
