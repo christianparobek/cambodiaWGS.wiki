@@ -58,3 +58,6 @@ Make symlinks to all my files. Rename:
 * Neafsey -> 2012-09-01, when their Nature Genetics paper was published
 * Chan -> 2012-09-06, when their PLoS NTD paper was published
 * Carlton -> 2015-01-01, roughly when I found out about their dataset
+* Miotto -> something
+
+Unfortunately, the quality encoding in the FASTQ fiels from Neafsey and Chan is all messed up... and this has been causing major problems with the `RealignerTargetCreator` and `IndelRealigner` steps of GATK.
