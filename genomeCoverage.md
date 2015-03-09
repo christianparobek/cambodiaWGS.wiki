@@ -11,4 +11,4 @@ Looking at the data, I'm going to exclude all samples with <5x coverage at <80% 
 * OM125
 * OM105
 
-That should leave us with 70 of our own samples (78-8) for haplotype calling. 
+That should leave us with 70 of our own samples (78-8) for haplotype calling. Remember, the best samples have only ~83% coverage at 5x/10x. This is probably because of masking, paralogs, etc. So 80% is pretty good!
