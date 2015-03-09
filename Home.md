@@ -6,6 +6,7 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * getting [otherPops](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops)
 
 ###Steps to good SNP-call data:
+* [genomeCoverage](https://github.com/christianparobek/cambodiaWGS/wiki/genomeCoverage) - using `bedtools` and/or GATK's `DepthOfCoverage`.
 * [variantCalling](https://github.com/christianparobek/cambodiaWGS/wiki/variantCalling) - documented as part of the gatk_pipeline repo and the `HaplotypeCaller` updates are documented here.
 * [weakestLinks](https://github.com/christianparobek/cambodiaWGS/wiki/weakestLink) - remove the lowest-coverage samples prior to downstream analysis. Gives us a shot at getting full haplotypes for all SNPs.
 * [variantFiltering](https://github.com/christianparobek/cambodiaWGS/wiki/variantFiltering) - modeled loosely after [Manske et al](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
