@@ -60,4 +60,12 @@ Make symlinks to all my files. Rename:
 * Carlton -> 2015-01-01, roughly when I found out about their dataset
 * Miotto -> something
 
-Unfortunately, the quality encoding in the FASTQ fiels from Neafsey and Chan is all messed up... and this has been causing major problems with the `RealignerTargetCreator` and `IndelRealigner` steps of GATK.
+Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed up (according to `fastqc` the quality encoding of our fastqs and Neafsey's fastqs is Sanger, while Chan uses Illumina 1.5). This plays havoc with `RealignerTargetCreator` and `IndelRealigner` steps of GATK, causing the whole snakeprocess to crash. To fix this, I downloaded and compiled `seqtk` on Kure using [these instructions](http://ged.msu.edu/angus/tutorials-2013/seqtk_tools.html). Next, convert to Sanger encoding:
+
+    for name in `ls | grep "_1" | sed 's/_1.fastq.gz//'`
+    do
+    
+    bsub seqtk seq -Q 64 -V $name_1.fastq.gz | gzip > $name_1.sanger.fastq.gz
+    bsub seqtk seq -Q 64 -V $name_2.fastq.gz | gzip > $name_2.sanger.fastq.gz
+    
+    done
