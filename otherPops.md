@@ -65,7 +65,8 @@ Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed u
     for name in `ls | grep "_1" | sed 's/_1.fastq.gz//'`
     do
     
-    bsub seqtk seq -Q 64 -V $name_1.fastq.gz | gzip > $name_1.sanger.fastq.gz
-    bsub seqtk seq -Q 64 -V $name_2.fastq.gz | gzip > $name_2.sanger.fastq.gz
+    bsub bash -c "seqtk seq -Q 64 -V $name_1.fastq.gz > $name_1.sanger.fastq"
+    bsub bash -c "seqtk seq -Q 64 -V $name_2.fastq.gz > $name_2.sanger.fastq"
+        # The "bash -c" is necessary since this is just a bash command with a redirect
     
     done
