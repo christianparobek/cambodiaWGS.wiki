@@ -1,4 +1,4 @@
-We can use Fws to assess the multiplicity of infection from _P. falciparum_ and _P. vivax whole-genome data. For more info on Fws, see [here](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
+We can use Fws to assess the multiplicity of infection from _P. falciparum_ and _P. vivax_ whole-genome data. For more info on Fws, see [here](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
 
 Because the Fws metric was introduced without an associated tool for calculating it, I had to program it myself in `R`.
 
