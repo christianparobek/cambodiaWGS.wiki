@@ -71,7 +71,7 @@ Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed u
     
     done
 
-For the Miotto genomes, I downloaded the SRA files to Kure, and now converting to fastq:
+For the Miotto genomes, I downloaded the SRA files to Kure, and now converting to FASTQ. This is going to take a while:
 
     for file in `ls sra/`
     do
