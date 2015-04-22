@@ -70,3 +70,10 @@ Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed u
         # The "bash -c" is necessary since this is just a bash command with a redirect
     
     done
+
+For the Miotto genomes, I downloaded the SRA files to Kure, and now converting to fastq:
+
+    for file in `ls sra/`
+    do
+    fastq-dump --split-files --gzip -Q 64 sra/$file --outdir fastq/
+    done
