@@ -21,3 +21,9 @@ Hitchiking events can "greatly reduce differentiation among subdivided populatio
 Since we have the first sympatric whole-genome datasets, we could maybe test out some of these hypotheses to figure out what the truth is.
 
 For all of our gene- and exon-wise tests, is the fact that we have MOI>1 in many samples a big problem? If it calculates stats (Tajima's D, Fst) by allele, then could these MOI>1 samples be introducing false alleles into the population? SNP-by-SNP, MOI>1 is not a problem. But maybe it is gene-by-gene?
+
+#####05 May 2015
+Got a list of _P. vivax_ and _P. falciparum_ orthologs from PlasmoDB. Susanne helped me I think. These should be all the orthologs for which there is a 1:1 comparison - one from Pv and one from Pf. To process the file I downloaded from PlasmoDB, I did this:
+
+    grep "PVX" GenesByOrthologs_summary.txt | grep -v ", PF" | cut -f 1,2 > pv_pf_orthologs.txt
+
