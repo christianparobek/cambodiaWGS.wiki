@@ -1,0 +1,37 @@
+One way to get at the demography question, using inference (rather than coalescent MCMC simulations). Specifically, using `dadi`. This is what [Chang _et al._](http://www.ncbi.nlm.nih.gov/pubmed/22734050) used.
+
+####Installation
+
+Sandeep helped me set it up on Kure as a `python` module:
+
+Get the `site-packages` directory working
+
+    module add python/2.6.5
+    cd ~
+    mkdir -p lib/python2.6/site-packages/ ## (This is where dadi will live)
+    cd /netscr/prchrist/installs ## (Dir where you download the zip file- can be whatever you want)
+    wget https://dadi.googlecode.com/files/dadi-1.6.3.zip
+
+Install `dadi`
+
+    bsub -Is /bin/bash
+    unzip dadi-1.6.3.zip
+    cd dadi-1.6.3
+    export PYTHONPATH=$PYTHONPATH:/nas02/home/p/r/prchrist/lib/python2.6/site-packages
+    python setup.py install --prefix=/nas02/home/p/r/prchrist
+
+You should now see the installation under
+
+    /nas02/home/p/r/prchrist/Library/lib/python2.6/site-packages
+
+Add the follwing line to the bottom of your ~/.bashrc file and save the change:
+
+    export PYTHONPATH=$PYTHONPATH:/nas02/home/p/r/prchrist/Library/lib/python2.6/site-packages
+
+Now, log out and back into Kure and try to import dadi into a Python session (**note this package appears to require a X connection to work**). To get `dadi` up and running:
+
+    bsub -q int -Is /bin/bash
+    python
+    import dadi
+
+####Running `dadi`
