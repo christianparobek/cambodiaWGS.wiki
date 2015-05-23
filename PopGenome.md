@@ -27,3 +27,5 @@ Got a list of _P. vivax_ and _P. falciparum_ orthologs from PlasmoDB. Susanne he
 
     grep "PVX" GenesByOrthologs_summary.txt | grep -v ", PF" | cut -f 1,2 > pv_pf_orthologs.txt
 
+#####23 May 2015
+GO term enrichment is possible with PlasmoDB. When I take the list of genes with a detaTajD < -3 (i.e. genes which have a higher Tajima's D in _P. falciparum_ than in _P. vivax_), we find a Bonferroni-corrected p-value of ~0.025 for metal/cation/ion-binding proteins. This is a 5x enrichment (23 genes out of a background of 434). On the other extreme, for the genes with deltaTajD > 1 (i.e. genes that have higher Tajima's D in _P. vivax_ than in _P. falciparum_), there may be a slight enrichment for genes that are part of celluar differentiation / developmental processes.
