@@ -71,9 +71,4 @@ Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed u
     
     done
 
-For the Miotto genomes, I downloaded the SRA files to Kure, and now converting to FASTQ. This is going to take a while:
-
-    for file in `ls sra/`
-    do
-    fastq-dump --split-files --gzip -Q 64 sra/$file --outdir fastq/
-    done
+For the Miotto genomes, I downloaded the SRA files to Kure and tried to convert to FASTQ, but after much effort I gave up. Now, discovered how to download the FASTQs from EBI/ENA using Aspera (`ascp`). First, I need to decide which ENA Sample Accessions (ERS###) were included in the 2013 paper that identified the KH groups. Accessions included in the paper are [here](http://www.nature.com/ng/journal/v45/n6/extref/ng.2624-S1.pdf). The ENA/EBI key for downloading FASTQs is [here](http://www.ebi.ac.uk/ena/data/warehouse/filereport?accession=ERP000190&result=read_run&fields=study_accession,secondary_study_accession,sample_accession,secondary_sample_accession,experiment_accession,run_accession,tax_id,scientific_name,instrument_model,library_layout,fastq_ftp,submitted_ftp,cram_index_ftp&download=txt).
