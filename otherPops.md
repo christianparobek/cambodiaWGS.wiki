@@ -58,7 +58,7 @@ Make symlinks to all my files. Rename:
 * Neafsey -> 2012-09-01, when their Nature Genetics paper was published
 * Chan -> 2012-09-06, when their PLoS NTD paper was published
 * Carlton -> 2015-01-01, roughly when I found out about their dataset
-* Miotto -> something
+* Miotto -> 2013-04-28, when their Nature Genetics paper was published
 
 Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed up (according to `fastqc` the quality encoding of our fastqs and Neafsey's fastqs is Sanger, while Chan uses Illumina 1.5). This plays havoc with `RealignerTargetCreator` and `IndelRealigner` steps of GATK, causing the whole snakeprocess to crash. To fix this, I downloaded and compiled `seqtk` on Kure using [these instructions](http://ged.msu.edu/angus/tutorials-2013/seqtk_tools.html). Next, convert to Sanger encoding:
 
