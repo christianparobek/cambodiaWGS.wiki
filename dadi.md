@@ -35,7 +35,7 @@ Now, log out and back into Kure and try to import dadi into a Python session (**
     import dadi
 
 ####Running `dadi`
-Before I can do anything, I need to convert our SNP data into `dadi` format.[Here](https://groups.google.com/forum/#!topic/dadi-user/p1WvTKRI9_0) is a discussion.
+Before I can do anything, I need to convert our SNP data into `dadi` format. [Here](https://groups.google.com/forum/#!topic/dadi-user/p1WvTKRI9_0) is a discussion.
 
 OK, so first need to load in the VCF file. Going to try to use it with `pysam` module, so need to `bgzip` the VCF file first:
 
