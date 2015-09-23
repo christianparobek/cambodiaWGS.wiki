@@ -32,3 +32,6 @@ I will document my analysis through this wiki. The associated scripts (and resul
 
 ###Demography
 * [dadi](https://github.com/christianparobek/cambodiaWGS/wiki/dadi) - Inference of population demographic parameters. What Hartl used in their MBE paper.
+
+###Miscellaneous
+* [snpEff](https://github.com/christianparobek/cambodiaWGS/wiki/snpEff) - Use it to predict SNP functions. Will be useful for subsetting variants for class analysis.
