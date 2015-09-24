@@ -39,4 +39,5 @@ Before I can do anything, I need to convert our SNP data into `dadi` format. [He
 
 What I ended up doing is recorded in the script `vcf2dadi.py`.
 
- 
+####Plotting AFS
+We're first going to plot AFS from Pf and Pv by site type (syn, nonsyn, genic, intergenic). Also want to graph and model against the AFS from a constant-size WF population.
