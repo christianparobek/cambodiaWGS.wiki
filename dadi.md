@@ -40,4 +40,4 @@ Before I can do anything, I need to convert our SNP data into `dadi` format. [He
 What I ended up doing is recorded in the script `vcf2dadi.py`.
 
 ####Plotting AFS
-We're first going to plot AFS from Pf and Pv by site type (syn, nonsyn, genic, intergenic). Also want to graph and model against the AFS from a constant-size WF population.
+We're first going to plot AFS from Pf and Pv by site type (syn, nonsyn, genic, intergenic). Also want to graph and model against the AFS from a constant-size WF population. To model the population, I compiled `ms` on Kure. At a minimum, I need these parameters: `ms num_indivs num_reps_to_run` and an extra parameter either giving the number of sites to model, or the theta. For theta, can use mutation rate from [here](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003293) - 1.0–9.7×10−9 mutations per base pair per generation.
