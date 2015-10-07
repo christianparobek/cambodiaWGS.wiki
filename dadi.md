@@ -47,4 +47,4 @@ Notes about `dadi`:
 * []
 
 ####2015-10-07
-My CP3 group (from JP's paper) is actually a single genotype! All 19 of them! So can't use it in `dadi` simulations. So must just look at CP1, 2, 4. 
+My CP3 group (from JP's paper) is actually a single genotype (at least at the synonymous sites)! All 19 of them! So can't use it in `dadi` simulations. So must just look at CP1, 2, 4. 
