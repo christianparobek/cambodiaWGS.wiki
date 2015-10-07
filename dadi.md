@@ -45,3 +45,6 @@ We're first going to plot AFS from Pf and Pv by site type (syn, nonsyn, genic, i
 Notes about `dadi`:
 * [`dadi` calculates theta differently than the other parameters](https://groups.google.com/forum/#!topic/dadi-user/UCoDSgxGv8E). Apparently, theta is easy to find once we've optimized the other parameters. Supplying a fixed value of theta can be useful if we have it and don't want to fit it from the data. 
 * []
+
+####2015-10-07
+My CP3 group (from JP's paper) is actually a single genotype! All 19 of them! So can't use it in `dadi` simulations. So must just look at CP1, 2, 4. 
