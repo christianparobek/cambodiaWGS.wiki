@@ -3,6 +3,8 @@ I am trying again to get a sense of the percent of genes that are covered to a c
 So, need to make a list of genes in the Pf and Pv genomes:
 
 ```
+grep -v "^#" /proj/julianog/refs/Pf3D7_v13.0/PlasmoDB-13.0_Pfalciparum3D7.gff | grep "gene" | cut -d$'\t' -f1,4,5 | sort -u > pf3D7_v13_genes.bed
+wc -l pf3D7_v13_genes.bed
 
 ```
 
