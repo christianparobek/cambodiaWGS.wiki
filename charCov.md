@@ -5,3 +5,5 @@ So, need to make a list of genes in the Pf and Pv genomes:
 ```
 
 ```
+
+bedtools coverage -a intervals/pf3D7_v13_genes.bed -b aln/BB052.realn.bam
