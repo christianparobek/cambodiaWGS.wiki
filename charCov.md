@@ -8,4 +8,4 @@ wc -l pf3D7_v13_genes.bed
 
 ```
 
-bedtools coverage -a intervals/pf3D7_v13_genes.bed -b aln/BB052.realn.bam
+I wrote a script to calculate the actual percent of genes in each sample that has average per-gene coverage of at least X reads. It is here: https://github.com/christianparobek/utils/blob/master/geneDepth.sh.
