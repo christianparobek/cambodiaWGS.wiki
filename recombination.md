@@ -1,3 +1,5 @@
+Also, see my [page](https://github.com/christianparobek/cambodiaWGS/wiki/gubbins) on `gubbins` work.
+
 Estimating Recombination:
 
 LD and Recombo are related. May be possible to estimate recombination from popgen data like what we have.
