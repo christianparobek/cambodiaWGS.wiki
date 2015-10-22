@@ -1,4 +1,5 @@
 Also, see my [page](https://github.com/christianparobek/cambodiaWGS/wiki/gubbins) on `gubbins` work.
+And my [page](https://github.com/christianparobek/cambodiaWGS/wiki/LDhat) for `LDhat`.
 
 Estimating Recombination:
 
