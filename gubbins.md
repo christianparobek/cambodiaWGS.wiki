@@ -12,3 +12,5 @@ gubbins_drawer.py -o chr14.pdf -t chr14.intervals.final_tree.tre chr14.intervals
 The `run_gubbins.py` ran surprisingly fast, (minutes, even for the largest chromosome) compared to >24hrs for acinetobacter. Looking at the ML phylogeny + recombination blocks, the results didn't make much sense... i.e. there were just a few recombination block scattered here and there, and they didn't seem to add up to the areas I thought were recombinant based on the pairwise FST.
 
 So, need to consider just two groups together (eg. just CP3 and CP4 samples together, without CP1 and CP2), as maybe the extra groups are throwing it all off. So (in the `dadi/data/pf` folder) make a CP3-CP4 VCF file and use that to make a new set of chromosomes, that just have CP3 and CP4 individuals.
+
+Even just looking at CP3 and CP4 together doesn't give what I would have expected - I'm not seeing large predicted recombination events like I thought I would. Perhaps I don't fully understand how it works.
