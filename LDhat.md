@@ -1,4 +1,4 @@
-LDhat is what many have recommended to use to estimate rho (population-scaled recombination rate). `r` is the per-generation recombination rate. Good review [here](http://www.ncbi.nlm.nih.gov/pubmed/14631356). However, it seems that LDhat won't draw those decay graphs - is this true?
+LDhat ([manual](https://github.com/auton1/LDhat/blob/master/manual.pdf)) is what many have recommended to use to estimate rho (population-scaled recombination rate). `r` is the per-generation recombination rate. Good review [here](http://www.ncbi.nlm.nih.gov/pubmed/14631356). However, it seems that LDhat won't draw those decay graphs - is this true?
 
 I would like to use recombination to do two things:
 
