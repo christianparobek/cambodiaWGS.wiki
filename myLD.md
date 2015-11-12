@@ -4,4 +4,4 @@ As a reminder, I'm bootstrapping from the entire Pf Cambodia WGS population and 
 
 Once I got this up and running, I thought that it is odd that r2 for CP2 never decays all the way to zero (at least out to 200000 bps apart). It decays to like 0.1 or 0.2 or something, but not below that. Could either be because this CP2 population (the "founder" population) is still pretty clonal in some areas of the genome or because what I've done is somehow messed up (but I feel like it's roughly correct because it's giving the expected results and we see an immediate decay from 0 on out).
 
-Anyway, so I'm testing this pipeline out on my _P. vivax_ VCF as well. It has many more SNPs, so the filesizes get real big real fast, but I want to see whether it decays to zero between SNPs that are far away. 
+Anyway, so I'm testing this pipeline out on my _P. vivax_ VCF as well. It has many more SNPs, so the filesizes get real big real fast, but I want to see whether it decays to zero between SNPs that are far away. Plotting decay, it does seem that Pv LD decays to zero or nearly zero.
