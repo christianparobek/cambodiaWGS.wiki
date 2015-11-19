@@ -4,7 +4,7 @@ I will document my analysis through this wiki. The associated scripts (and resul
 
 ###Getting Additional Populations:
 * getting [otherPops](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops)
-* getting [liftOver](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops) coordinates to compare my population with Miotto's SNP calls
+* getting [liftOver](https://github.com/christianparobek/cambodiaWGS/wiki/liftOver) coordinates to compare my population with Miotto's SNP calls
 
 ###Steps to good SNP-call data:
 * [HaplotypeCaller](https://github.com/christianparobek/cambodiaWGS/wiki/HapCaller) - decided that I should look into GATK's `HaplotypeCaller`
