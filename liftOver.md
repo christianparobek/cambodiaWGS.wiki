@@ -12,4 +12,11 @@ Pf3D7_07_v3	403620	403621	crt
 
 Even though this seems to work, I want to do another check before going wild, mainly to make sure that this will work with our data, and in part to confirm that Miotto's v5.5 3D7 genome is the v2 build. So, get his excel file, and take the chr and position column and paste them into a bed-format file (tab delimited chr->start->end), where start is position - 1 and end is position. Also had to change the chr names from MAL## to Pf3D7_##. Run the `liftOver`, then intersect with `our_goods_UG.pass.vcf`, which has ~7200 variants in it. The intersection (via `bedtools`) of these two files is 619 variants, which might mean this is working well. To check, I took the first variant and verified that it falls in the same gene in both the old and the new genome versions, and it does. To verify even further, I took the same BED file but added 1 to both the start and end positions, then ran the `liftOver` and `bedtools intersect` and got only 15 variants. So I think the original start and end positions worked well.
 
-Now that I can convert 
+Now that I can convert coordinates, this is what I need to do:
+
+1. liftOver the entire Miotto bed
+2. Split the VCF into CP group VCFs
+3. Intersect liftedOver bed with by-group VCFs to produce by-group liftOvers
+4. Intersect liftedOver bed with by-group VCFs to produce intersected liftover bed
+
+These are described further in `liftOver.sh`. Once this is done, I can read in to `R` and make a boxplot. Lone boxplot is at `boxplotter.r`, and PCA-with-boxplot is at `pca_boxplot_plotter.r`.
