@@ -20,3 +20,5 @@ Now that I can convert coordinates, this is what I need to do:
 4. Intersect liftedOver bed with by-group VCFs to produce intersected liftover bed
 
 These are described further in `liftOver.sh`. Once this is done, I can read in to `R` and make a boxplot. Lone boxplot is at `boxplotter.r`, and PCA-with-boxplot is at `pca_boxplot_plotter.r`.
+
+All of these files live on Kure now, but I did the liftover on my Ubuntu laptop.
