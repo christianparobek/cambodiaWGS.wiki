@@ -25,9 +25,10 @@ I will document my analysis through this wiki. The associated scripts (and resul
 
 ###Selective Sweeps:
 * [hapFLK](https://forge-dga.jouy.inra.fr/projects/hapflk) - Andrew found this and recommended. Looks like it is sensitive and specific for sweeps even in complicated demographic backgrounds, because it makes extended haplotypes, then does Fst on those, somehow.
+* [`selscan`](https://github.com/christianparobek/cambodiaWGS/wiki/circos) - This does iHS, EHH, XP-EHH, and something even newer. What I'm going to try to use for looking at selection.
 
 ###Cool Images:
-* [`circos`](https://github.com/christianparobek/cambodiaWGS/wiki/circos) - Cool, `perl`-based circular image maker.
+* [`circos`](https://github.com/christianparobek/cambodiaWGS/wiki/circos) - Cool, `perl`-based circular image maker. But I actually ended up using `circlize` in R.
 
 ###Bottlenecks:
 * [Loss of Rare Alleles](https://books.google.com/books?id=Evh1UD3ZYWcC&pg=PA161&lpg=PA161&dq=bottleneck+loss+of+rare+alleles&source=bl&ots=pM2MmqV_SO&sig=Nbb1xYh4LzN6MwpJJLRa-61Csbc&hl=en&sa=X&ei=i6nkVN6yN8O-ggSSoIEI&ved=0CEMQ6AEwBQ#v=snippet&q=%22rare%20alleles%20can%20be%20lost%20quickly%20in%20small%20populations%22&f=false) - If we find a greater loss of rare alleles in _P. falciparum_ than in _P. vivax_, then maybe that's evidence that _P. falciparum_ has undergone a greater genetic bottleneck than _P. vivax_.
