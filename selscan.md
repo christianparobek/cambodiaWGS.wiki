@@ -5,7 +5,7 @@ Implements the following three methods:
 * [EHH](http://www.ncbi.nlm.nih.gov/pubmed/12397357?dopt=Abstract) looks at haplotype-block decay in a population.  
 * [XP-EHH](http://www.ncbi.nlm.nih.gov/pubmed/17943131?dopt=Abstract) will compare haploype-block decay between two populations.  
 * [iHS](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0040072) somehow builds on EHH.
-* [nSL](http://mbe.oxfordjournals.org/content/31/5/1275.full.pdf+html) is similar to iHS but doesn't require a genetic map (in cM) and can detect soft sweeps.
+* [nSL](http://mbe.oxfordjournals.org/content/31/5/1275.full.pdf+html) is similar to iHS but doesn't require a genetic map (in cM) and can detect soft sweeps. More robust to recombination rate variation than the others.
 
 For now going to run on my laptop or desktop, because the pre-compiled binaries don't work on Kure - though it seems like I somehow got it to work earlier in the week.
 
