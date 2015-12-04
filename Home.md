@@ -21,6 +21,7 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
 * Derrick's [dupFinder](https://github.com/christianparobek/cambodiaWGS/wiki/dupFinder)
 * [Structural Variant Analysis](https://github.com/christianparobek/cambodiaWGS/wiki/structVariants)
+* [mal10mal13](https://github.com/christianparobek/cambodiaWGS/wiki/mal10mal13) - Jess suggested that we look to see if these mutations, described in Michele's Lancet ID paper, correlate with CP group.
 
 ###Selective Sweeps:
 * [hapFLK](https://forge-dga.jouy.inra.fr/projects/hapflk) - Andrew found this and recommended. Looks like it is sensitive and specific for sweeps even in complicated demographic backgrounds, because it makes extended haplotypes, then does Fst on those, somehow.
