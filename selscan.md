@@ -5,3 +5,12 @@ Implements the following three methods:
 * [EHH](http://www.ncbi.nlm.nih.gov/pubmed/12397357?dopt=Abstract) looks at haplotype-block decay in a population.  
 * [XP-EHH](http://www.ncbi.nlm.nih.gov/pubmed/17943131?dopt=Abstract) will compare haploype-block decay between two populations.  
 * [iHS](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0040072) somehow builds on EHH.
+* nSL somehow divides out the need for a genetic map (in cM, which the others seem to require)
+
+For now going to run on my laptop or desktop, because the pre-compiled binaries don't work on Kure - though it seems like I somehow got it to work earlier in the week.
+
+So one issue is going to be that the VCF GT field must be coded X/X, diploid style. Not sure if this is exactly fair, but going to turn 0 into 0/0 and 1 into 1/1.
+
+    sed 's/\t0:/\t0\/0:/g' our_goods_UG.pass.vcf | sed 's/\t1:/\t1\/1:/g' > our_goods_UG.pass.diploid.vcf
+
+Also, apparently I need to split by chromosome.
