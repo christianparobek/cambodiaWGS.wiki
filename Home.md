@@ -26,6 +26,7 @@ I will document my analysis through this wiki. The associated scripts (and resul
 ###Selective Sweeps:
 * [hapFLK](https://forge-dga.jouy.inra.fr/projects/hapflk) - Andrew found this and recommended. Looks like it is sensitive and specific for sweeps even in complicated demographic backgrounds, because it makes extended haplotypes, then does Fst on those, somehow.
 * [`selscan`](https://github.com/christianparobek/cambodiaWGS/wiki/selscan) - This does iHS, EHH, XP-EHH, and something even newer. What I'm going to try to use for looking at selection.
+* [Identity by Descent](https://github.com/christianparobek/cambodiaWGS/wiki/ibd) - A related question to selective sweeps is identity by descent - finding genomic fragments that are shared among samples.
 
 ###Cool Images:
 * [`circos`](https://github.com/christianparobek/cambodiaWGS/wiki/circos) - Cool, `perl`-based circular image maker. But I actually ended up using `circlize` in R.
