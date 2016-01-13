@@ -72,3 +72,23 @@ Unfortunately, the quality encoding in the FASTQ fiels from Chan is all messed u
     done
 
 For the Miotto genomes, see the Rmd document I pushed to extraPops folder on KURE and github.
+
+#####2016-01-13
+Need to get **Conway's 100 Guinea Genomes** so I can try out nSL methods on them. I started out with a list of ERS IDs, found [here](http://mbe.oxfordjournals.org/content/suppl/2014/03/17/msu106.DC1/Supplementary_Tables_S1-S2_S4-S7.pdf). Kept just the accessions and called it `guinea_accessions.txt`. Also downloaded a table of metadata for this project (and others), which includes a column for ERS IDs and a column for FASTQ links, found [here](http://www.ebi.ac.uk/ena/data/warehouse/filereport?accession=ERP000190&result=read_run&fields=study_accession,secondary_study_accession,sample_accession,secondary_sample_accession,experiment_accession,run_accession,tax_id,scientific_name,instrument_model,library_layout,fastq_ftp,submitted_ftp,cram_index_ftp&download=txt) and called `ERP000190.txt`. Then ran the following in R:
+
+```
+data <- read.table("ERP000190.txt", header = TRUE) # read in metadata
+ers <- read.table("guinea_accessions.txt") # read in ERS numbers we care about
+guinea <- data[data$secondary_sample_accession %in% ers$V1,] # intersect
+write.table(guinea, file = "out.txt") # write results
+```
+
+Then make a list of the 100 R1 and 100 R2 links, call it `guinea_pointers.txt` and download it on desktop computer using:
+
+```
+for pointer in `cat guinea_pointers.txt`
+do
+ascp -QT -l 300m -i /home/christian/.aspera/connect/etc/asperaweb_id_dsa.openssh era-fasp@fasp.sra.ebi.ac.uk:$pointer fastq/
+done
+``` 
+
