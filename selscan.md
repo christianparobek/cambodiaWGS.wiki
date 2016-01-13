@@ -24,5 +24,5 @@ grep "^#\|^Pv_Sal1_chr$i" our_goods_UG.pass.diploid.vcf > chr$i.vcf
 done
 ```
 
-####2016-01-12
+####2016-01-13
 I wasn't able to find any signatures of selection in my _P. vivax_ Cambodia data. Not sure if that's because I don't know what I'm doing or because there's nothing there to find. So, I'm going to run nSL on the Gambia genomes to see if I can find what they found. Paper [here](http://mbe.oxfordjournals.org/content/31/6/1490.full.pdf+html). Details of how I got the genomes [here](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops).
