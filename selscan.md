@@ -26,3 +26,13 @@ done
 
 ####2016-01-13
 I wasn't able to find any signatures of selection in my _P. vivax_ Cambodia data. Not sure if that's because I don't know what I'm doing or because there's nothing there to find. So, I'm going to run nSL on the Gambia genomes to see if I can find what they found. Paper [here](http://mbe.oxfordjournals.org/content/31/6/1490.full.pdf+html). Details of how I got the genomes [here](https://github.com/christianparobek/cambodiaWGS/wiki/otherPops).
+
+```
+sed 's/\t0:/\t0\/0:/g' guinea.pass.vcf | sed 's/\t1:/\t1\/1:/g' > guinea.pass.diploid.vcf # make it diploid style
+
+# split by chromosome
+for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14
+do
+grep "^#\|^Pf3D7_$i\_v3" guinea.pass.diploid.vcf > chr$i.vcf
+done
+```
