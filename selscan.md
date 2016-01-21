@@ -40,8 +40,15 @@ done
 # calculate nSL
 for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14
 do
-../bin/linux/selscan --nsl --vcf chr$i.vcf --out chr$i.res
+../bin/linux/selscan --nsl --vcf chr$i.vcf --out chr$i.res --skip-low-freq --maf 0.05
 done
+
+## DO I NEED TO NORMALIZE??
+./norm --ihs --files chr$i.res.nsl.out > chr$i/.res/nsl/norm
 ```
 
-./norm --ihs --files chr$i.res.nsl.out > chr$i/.res/nsl/norm
+A potential problem I just found is with the format of the VCF file. I'm having to convert it to diploid by adding pseudo haplotypes in there... is that a problem?
+
+Also, instead of filtering out minor alleles in GATK, I could filter out in selscan: 
+
+    --skip-low-freq --maf 0.05 #(which is the default) 
