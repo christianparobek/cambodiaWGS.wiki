@@ -47,7 +47,7 @@ done
 ./norm --ihs --files chr$i.res.nsl.out > chr$i/.res/nsl/norm
 ```
 
-A potential problem I just found is with the format of the VCF file. I'm having to convert it to diploid by adding pseudo haplotypes in there... is that a problem?
+A potential problem I just found is with the format of the VCF file. I'm having to convert it to diploid by adding pseudo haplotypes in there... is that a problem? I don't think so from looking at the nSL calculation... at least not for un-normalized, because the ancestral freq is always divided by derived frequency. 
 
 Also, instead of filtering out minor alleles in GATK, I could filter out in selscan: 
 
