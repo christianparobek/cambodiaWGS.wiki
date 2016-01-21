@@ -52,3 +52,15 @@ A potential problem I just found is with the format of the VCF file. I'm having 
 Also, instead of filtering out minor alleles in GATK, I could filter out in selscan: 
 
     --skip-low-freq --maf 0.05 #(which is the default) 
+
+Do it for P. vivax:
+
+```
+sed 's/\t0:/\t0\/0:/g' our_goods_UG.pass.vcf | sed 's/\t1:/\t1\/1:/g' > our_goods_UG.pass.diploid.vcf
+
+for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14
+do
+     grep "^#\|^Pv_Sal1_chr$i" our_goods_UG.pass.diploid.vcf > chr$i.vcf
+     ../bin/linux/selscan --nsl --vcf chr$i.vcf --out chr$i.res --skip-low-freq --maf 0.05
+done
+```
