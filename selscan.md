@@ -53,7 +53,7 @@ Also, instead of filtering out minor alleles in GATK, I could filter out in sels
 
     --skip-low-freq --maf 0.05 #(which is the default) 
 
-Do it for P. vivax:
+Do it for _P. vivax_:
 
 ```
 sed 's/\t0:/\t0\/0:/g' our_goods_UG.pass.vcf | sed 's/\t1:/\t1\/1:/g' > our_goods_UG.pass.diploid.vcf
@@ -64,3 +64,5 @@ do
      ../bin/linux/selscan --nsl --vcf chr$i.vcf --out chr$i.res --skip-low-freq --maf 0.05
 done
 ```
+
+This gave kind of a gimish of results - no locus stood out as under strong positive selection in the _P. vivax_ genome. Even though nSL is supposed to be more sensitive and easier to use than iHS, we still want to use iHS to as well because it's more established and more commonly used. Problem is to make a genetic map. Apparently this can be done using LDhat...
