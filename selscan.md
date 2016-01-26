@@ -66,3 +66,6 @@ done
 ```
 
 This gave kind of a gimish of results - no locus stood out as under strong positive selection in the _P. vivax_ genome. Even though nSL is supposed to be more sensitive and easier to use than iHS, we still want to use iHS to as well because it's more established and more commonly used. Problem is to make a genetic map. Apparently this can be done using LDhat...
+
+####2016-01-26
+Some clues: Auton et al. published genetic maps in both Science ([methods here](http://classic.sciencemag.org/content/suppl/2012/03/14/science.1216872.DC1/Auton.SOM.pdf)) and PLOS Genetics ([methods here](http://journals.plos.org/plosgenetics/article/asset?unique&id=info:doi/10.1371/journal.pgen.1003984.s020)).
