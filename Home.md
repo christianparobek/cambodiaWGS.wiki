@@ -13,6 +13,11 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [weakestLinks](https://github.com/christianparobek/cambodiaWGS/wiki/weakestLink) - remove the lowest-coverage samples prior to downstream analysis. Gives us a shot at getting full haplotypes for all SNPs.
 * [variantFiltering](https://github.com/christianparobek/cambodiaWGS/wiki/variantFiltering) - modeled loosely after [Manske et al](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html).
 
+###Multiplicity of Infection:
+* [Fws](https://github.com/christianparobek/cambodiaWGS/wiki/Fws) - using my `Rmd` Fws script to decide monoclonal vs multiclonal.
+* [estMoi](https://github.com/christianparobek/cambodiaWGS/wiki/estMoi) - using this `perl` script to calculate an actual MOI for each of my Pv and Pf samples.
+* [_pvmsp1_ deep sequencing](https://github.com/christianparobek/cambodiaWGS/wiki/pvmsp1DeepSeek) - Deen deep sequenced all these to get a sense of MOI. Want to see how well it agrees with Fws and estMoi.
+
 ###Population Differentiation:
 * [PopGenome](https://github.com/christianparobek/cambodiaWGS/wiki/PopGenome) - the "Swiss Army Knife" package for population genetic analyses.
 * [vcf2structure](https://github.com/christianparobek/cambodiaWGS/wiki/vcf2structure) - VCF file format must be converted to `STRUCTURE` format for both `STRUCTURE` and `adegenet` analysis.
