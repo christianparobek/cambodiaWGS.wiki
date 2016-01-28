@@ -1,0 +1,1 @@
+Can use `estMoi` `perl` script to calculate an actual MOI for each of my _P. falciparum_ and _P. vivax_ samples. Here's the [link](http://pathogenseq.lshtm.ac.uk/estmoi).
