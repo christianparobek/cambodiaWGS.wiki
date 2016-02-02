@@ -1,4 +1,4 @@
-[`selscan`](http://mbe.oxfordjournals.org/content/early/2014/07/25/molbev.msu211) is a new program that looks for positive selection. Source code and binaries [here](https://github.com/szpiech/selscan).
+[`selscan`](http://mbe.oxfordjournals.org/content/early/2014/07/25/molbev.msu211) is a new program that looks for positive selection. Source code and binaries [here](https://github.com/szpiech/selscan). To compile on Kure, must comment the OSX lines and uncomment the Linux lines in the `src/Makefile`. The `make selscan` and put that binary in `/proj/julianog/bin`.
 
 Implements the following three methods:
 
@@ -6,8 +6,6 @@ Implements the following three methods:
 * [XP-EHH](http://www.ncbi.nlm.nih.gov/pubmed/17943131?dopt=Abstract) will compare haploype-block decay between two populations.  
 * [iHS](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0040072) somehow builds on EHH.
 * [nSL](http://mbe.oxfordjournals.org/content/31/5/1275.full.pdf+html) is similar to iHS but doesn't require a genetic map (in cM) and can detect soft sweeps. More robust to recombination rate variation than the others.
-
-For now going to run on my laptop or desktop, because the pre-compiled binaries don't work on Kure - though it seems like I somehow got it to work earlier in the week.
 
 So one issue is going to be that the VCF GT field must be coded X/X, diploid style. Not sure if this is exactly fair, but going to turn 0 into 0/0 and 1 into 1/1.
 
