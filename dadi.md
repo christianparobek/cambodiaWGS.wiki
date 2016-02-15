@@ -43,8 +43,15 @@ What I ended up doing is recorded in the script `vcf2dadi.py`.
 We're first going to plot AFS from Pf and Pv by site type (syn, nonsyn, genic, intergenic). Also want to graph and model against the AFS from a constant-size WF population. To model the population, I compiled `ms` on Kure. At a minimum, I need these parameters: `ms num_indivs num_reps_to_run` and an extra parameter either giving the number of sites to model, or the theta. For theta, can use mutation rate from [here](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003293) - 1.0–9.7×10−9 mutations per base pair per generation.
 
 Notes about `dadi`:
-* [`dadi` calculates theta differently than the other parameters](https://groups.google.com/forum/#!topic/dadi-user/UCoDSgxGv8E). Apparently, theta is easy to find once we've optimized the other parameters. Supplying a fixed value of theta can be useful if we have it and don't want to fit it from the data. 
-* []
+* [`dadi` calculates theta differently than the other parameters](https://groups.google.com/forum/#!topic/dadi-user/UCoDSgxGv8E). Apparently, theta is easy to find once we've optimized the other parameters. Supplying a fixed value of theta can be useful if we have it and don't want to fit it from the data.
 
 ####2015-10-07
-My CP3 group (from JP's paper) is actually a single genotype (at least at the synonymous sites)! All 19 of them! So can't use it in `dadi` simulations. So must just look at CP1, 2, 4. 
+My CP3 group (from JP's paper) is actually a single genotype (at least at the synonymous sites)! All 19 of them! So can't use it in `dadi` simulations. So must just look at CP1, 2, 4.
+
+####2016-02-15
+Systematically snakemake-izing `dadi` analysis:
+
+* Making dadi-formatted files
+* Calculating the AFS
+* Graphing the AFS
+* Running 1-pop models on each dataset
