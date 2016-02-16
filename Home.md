@@ -25,7 +25,7 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [`adegenet`](https://github.com/christianparobek/cambodiaWGS/wiki/adegenet) - this is for PCA in `R`
 * [recombination](https://github.com/christianparobek/cambodiaWGS/wiki/recombination)
 * Derrick's [dupFinder](https://github.com/christianparobek/cambodiaWGS/wiki/dupFinder)
-* [Structural Variant Analysis](https://github.com/christianparobek/cambodiaWGS/wiki/structVariants)
+* [Structural Variant Analysis](https://github.com/christianparobek/cambodiaWGS/wiki/structVariants) - Using primarily LUMPY.
 * [mal10mal13](https://github.com/christianparobek/cambodiaWGS/wiki/mal10mal13) - Jess suggested that we look to see if these mutations, described in Michele's Lancet ID paper, correlate with CP group.
 
 ###Selective Sweeps:
