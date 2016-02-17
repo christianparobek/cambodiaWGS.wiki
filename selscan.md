@@ -70,3 +70,7 @@ Some clues: Auton et al. published genetic maps in both Science ([methods here](
 
 ####2016-02-16
 Just getting back to this now. Chang [used LDhat](https://mbe.oxfordjournals.org/content/early/2012/07/24/molbev.mss161.full#sec-2) in her MBE paper to make a genetic map for the iHS analysis. Seems like she didn't break up the genome into little blocks for subanalysis like Auton did. Looking into this more, it looks like Auton [recommends breaking up into blocks](https://www.biostars.org/p/93330/) if you have a huge genome segment (multiple Mb) and hope to estimate mean rho over the whole segment. Although `stat` produces an estimate of mean rho, I don't think we care about that, so perhaps we can forego breaking into blocks. Here's a nice and transparent explanation of some [legume recombination](https://gbe.oxfordjournals.org/content/4/5/726.full).
+
+####2016-02-17
+Here's the plan:
+VCF --> VCFtools --> ldhat.sites & ldhat.locs --> LDhat --> map --> plinkize the map --> map --> selscan (iHS)
