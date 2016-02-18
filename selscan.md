@@ -73,4 +73,7 @@ Just getting back to this now. Chang [used LDhat](https://mbe.oxfordjournals.org
 
 ####2016-02-17
 Here's the plan:
-VCF --> VCFtools --> ldhat.sites & ldhat.locs --> LDhat --> map --> plinkize the map --> map --> selscan (iHS)
+
+VCF --> VCFtools --> ldhat.sites & ldhat.locs --> LDhat --> map --> plinkize the map --> map --> selscan (iHS).
+
+And now some notes about it. When VCFtools converts VCF -> locs file, it puts physical coords in KB! This is good.
