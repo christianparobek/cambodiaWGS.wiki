@@ -74,6 +74,6 @@ Just getting back to this now. Chang [used LDhat](https://mbe.oxfordjournals.org
 ####2016-02-17
 Here's the plan:
 
-VCF --> VCFtools --> ldhat.sites & ldhat.locs --> LDhat --> map --> plinkize the map --> map --> selscan (iHS).
+VCF --> VCFtools --> ldhat.sites & ldhat.locs --> LDhat --> map --> plinkize the map --> map --> selscan (iHS) --> normalize within allele-freq bins --> convert to p-values --> plot the p-values.
 
-And now some notes about it. When VCFtools converts VCF -> locs file, it puts physical coords in KB! This is good.
+And now some notes about it. When VCFtools converts VCF -> locs file, it puts physical coords in KB! This is good. And the last three steps (normalizing, converting to p-values, and plotting that) is taken from [Chang 2012](http://mbe.oxfordjournals.org/content/29/11/3427.full.pdf+html).
