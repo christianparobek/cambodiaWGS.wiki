@@ -83,5 +83,5 @@ Wrote an R script ``
 
 iHS output headers:
 
-<locusID> <physicalPos> <'1' freq> <ihh1> <ihh0> <unstandardized iHS>
+    <locusID> <physicalPos> <'1' freq> <ihh1> <ihh0> <unstandardized iHS>
 
