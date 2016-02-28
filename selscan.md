@@ -82,5 +82,6 @@ And now some notes about it. When VCFtools converts VCF -> locs file, it puts ph
 Wrote an R script ``
 
 iHS output headers:
-locus           phys-pos        1_freq          ihh_1           ihh_0           ihs
+
+<locusID> <physicalPos> <'1' freq> <ihh1> <ihh0> <unstandardized iHS>
 
