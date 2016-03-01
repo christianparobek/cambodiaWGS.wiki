@@ -87,8 +87,10 @@ iHS output headers:
 
 
 ####2016-03-01
-I have the nSL and iHS working now. For iHS, I needed to raise the ehh cutoff because at the default 0.05 it was hitting the ends of the chromosomes for all chrs except 12, 13, 14 which are presumably the longest. Now that we have some loci identified, we want to look at these more closely using EHH. The following EHH command works to give some results, but haven't had time to look at them yet or understand what they mean. One idea APM used was to draw those cool graphs using `rehh`.
+I have the nSL and iHS working now. For iHS, I needed to raise the ehh cutoff because at the default 0.05 it was hitting the ends of the chromosomes for all chrs except 12, 13, 14 which are presumably the longest. Now that we have some loci identified, we want to look at these more closely using EHH. The following EHH command works to give some results, but haven't had time to look at them yet or understand what they mean. This is for the big nSL value on chromosome 14 in the pv_mono group.
 
 ```
 selscan --ehh locus1511 --vcf /proj/julianog/users/ChristianP/cambodiaWGS/selscan/pv_mono/chr14.vcf --map /proj/julianog/users/ChristianP/cambodiaWGS/geneticMap/pv_mono/14.map --out ehh_pvmono_chr14
 ```
+
+One idea APM used was to draw those cool graphs using `rehh`.
