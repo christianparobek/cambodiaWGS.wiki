@@ -10,7 +10,7 @@ Requires a `.hap` file, which is a space-delimited file, with each line represen
 
 So in the above example, this represents three haplotypes / chromosomes / haploid individuals, with 9 markers each.
 
-The space-delimited map file (ends in `.inp`) is similar to the map file required by `selscan`. First column is locusID, second column is chromosome number, third column is genetic or physical distance, ancestral allele (1 or 2), derived allele (2 or 1). No header in case of either file. Example below.
+The space-delimited map file (ends in `.inp`) is similar to the map file required by `selscan`. First column is locusID, second column is chromosome number, third column is genetic or physical distance, ancestral allele (1 or 2), derived allele (2 or 1). No header in case of either file. Example below (not related to the `.hap` file example above).
 
 ```
 F0100190 1 113642 1 2
