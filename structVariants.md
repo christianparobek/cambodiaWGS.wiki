@@ -8,3 +8,7 @@ I ran `svtyper` for several days, and some samples finished and others didn't. E
 
 #####21 February 2016
 Just coming back to this now. And decided not to add the lumpy analysis to the `snanalysis.py` snakemake file, since this doesn't rely on a VCF. In theory we could do this once from the bams and not worry about it any more.
+
+#####07 March 2016
+To search for an event in a particular location...
+
