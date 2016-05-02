@@ -8,4 +8,6 @@ These are the genes we want to look at:
 | _pvkelch_ | PVX_083080 | Pv_Sal1_chr12 | 447729 | 449867 | + |
 | _pvmdr1_ | PVX_080100 | Pv_Sal1_chr10 | 361701 | 366095 | - |
 | _pvmdr2_ | PVX_118100 | Pv_Sal1_chr12 | 2412009  | 2416826 | + |
-| _abcb7_ | PVX_084521 | Pv_Sal1_chr13 | 385659 | 389101 | _ |
+| _abcb7_ | PVX_084521 | Pv_Sal1_chr13 | 385659 | 389101 | - |
+| _pvmrp1_ | PVX_097025 | Pv_Sal1_chr02 | 153642 | 158822 | - |
+
