@@ -22,3 +22,5 @@ And these are the _P. falciparum_ genes we want to look at:
 |_pfmrp1_|PF3D7_0112200|Pf3D7_01_v3|464726|470194|+|
 |_pfdhps_|PF3D7_0810800|Pf3D7_08_v3|548200|550616|+|
 |_pfdhfr_|PF3D7_0417200|Pf3D7_04_v3|748088|749914|+|
+
+Then make these into BED files, intersect with the appropriate VCF files, and run snpEff.
