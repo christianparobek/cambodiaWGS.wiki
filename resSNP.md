@@ -4,7 +4,7 @@ These are the genes we want to look at:
 
 | Name | ID | Chr | Start | End | +/- |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|  |   |   |   |   |   |
-|   |   |   |   |   |   |
-| pvmdr1 | PVX_080100  | Pv_Sal1_chr10 | 361701 | 366095 | - |
+| _pvcrt_ | PVX_087980  | Pv_Sal1_chr01 | 330260 | 334540 | + |
+| _pvkelch_ | PVX_083080 | Pv_Sal1_chr12 | 447729 | 449867 | + |
+| _pvmdr1_ | PVX_080100 | Pv_Sal1_chr10 | 361701 | 366095 | - |
 |   |   |   |   |   |   |
