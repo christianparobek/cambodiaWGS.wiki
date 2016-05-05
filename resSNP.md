@@ -26,3 +26,5 @@ And these are the _P. falciparum_ genes we want to look at:
 |_pfdhfr_|PF3D7_0417200|Pf3D7_04_v3|748088|749914|+|
 
 Then make these into BED files, intersect with the appropriate VCF files, and run snpEff.
+
+It looks like I'm going to have to look at allele frequencies in the unfiltered VCF file (i.e. the original one before any filters coverage, depth, or quality filters were applied). Perhaps in this case we should just look for previously characterized SNPs? Should we look in the entire Pf and Pv populations, or just in CP2 and mono? Maybe I should look in just CP2 and mono because part of the reason we're doing this is to provide evidence for why we're not seeing additional sweeps in _P. falciparum_ CP2. So need to go back to the original _P. vivax_ and _P. falciparum_ VCF and run the subsetting functions on those directly.
