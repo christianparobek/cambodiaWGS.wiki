@@ -10,6 +10,8 @@ These are the _P. vivax_ genes we want to look at:
 | _pvmdr2_ | PVX_118100 | Pv_Sal1_chr12 | 2412009  | 2416826 | + |
 | _pvmrp1_ | PVX_097025 | Pv_Sal1_chr02 | 153642 | 158822 | - |
 | _abcb7_ | PVX_084521 | Pv_Sal1_chr13 | 385659 | 389101 | - |
+| _dhfr_ | PVX_089950 | Pv_Sal1_chr05 | 964590 | 966464 | + |
+| _dhps_ | PVX_123230 | Pv_Sal1_chr14 | 1256701 | 1259581 | - |
 
 And these are the _P. falciparum_ genes we want to look at:
 
