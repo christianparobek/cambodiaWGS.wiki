@@ -29,19 +29,19 @@ And these are the _P. vivax_ nSL hits we want to look at:
 
 | Name | ID | Chr | Start | End | +/- |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|  | PVX_097025 | Pv_Sal1_chr02 | 153,642 | 158,822 | - |
-|  | PVX_003830 | Pv_Sal1_chr04 | 572,172 | 575,852 | + |
-|  | PVX_003825 | Pv_Sal1_chr04 | 578,341 | 582,085 | + |
-|  | PVX_092570 | Pv_Sal1_chr09 | 1,515,724 | 1,524,557 | - |
-|  | PVX_092760 | Pv_Sal1_chr09 | 1,700,267 | 1,706,017 | - |
+| _pvmrp1_ | PVX_097025 | Pv_Sal1_chr02 | 153,642 | 158,822 | - |
+| _sera5_ | PVX_003830 | Pv_Sal1_chr04 | 572,172 | 575,852 | + |
+| _sera4_ | PVX_003825 | Pv_Sal1_chr04 | 578,341 | 582,085 | + |
+| ApiAP2 | PVX_092570 | Pv_Sal1_chr09 | 1,515,724 | 1,524,557 | - |
+| AP2-O | PVX_092760 | Pv_Sal1_chr09 | 1,700,267 | 1,706,017 | - |
 | _pvmdr1_ | PVX_080100 | Pv_Sal1_chr10 | 361,701 | 366,095 | - |
-|  | PVX_114585 | Pv_Sal1_chr11 | 795,907 | 816,553 | - |
-|  | PVX_113370 | Pv_Sal1_chr11 | 1,863,442 | 1,869,261 | + |
-|  | PVX_118100 | Pv_Sal1_chr12 | 2,412,009 | 2,416,826 | + |
-|  | PVX_084521 | Pv_Sal1_chr13 | 385,659 | 389,101 | - |
+| SET-domain | PVX_114585 | Pv_Sal1_chr11 | 795,907 | 816,553 | - |
+| ApiAP2 | PVX_113370 | Pv_Sal1_chr11 | 1,863,442 | 1,869,261 | + |
+| _pvmdr2_ | PVX_118100 | Pv_Sal1_chr12 | 2,412,009 | 2,416,826 | + |
+| _abcB7_ | PVX_084521 | Pv_Sal1_chr13 | 385,659 | 389,101 | - |
 | ApiAP2 | PVX_122680 | Pv_Sal1_chr14 | 785,708 | 793,408 | + |
-|  | PVX_123682 | Pv_Sal1_chr14 | 1,651,896 | 1,652,723 | - |
-|  | PVX_123685 | Pv_Sal1_chr14 | 1,660,815 | 1,666,706 | - |
+| HP1 | PVX_123682 | Pv_Sal1_chr14 | 1,651,896 | 1,652,723 | - |
+| SET10 | PVX_123685 | Pv_Sal1_chr14 | 1,660,815 | 1,666,706 | - |
 
 Then make these into BED files, intersect with the appropriate VCF files, and run snpEff.
 
