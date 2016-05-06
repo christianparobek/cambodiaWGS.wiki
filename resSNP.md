@@ -50,3 +50,7 @@ It looks like I'm going to have to look at allele frequencies in the unfiltered 
 Made a bash script for getting the resistance genes regions out of the VCF file of interest, annotating those variants, then runs an Rscript that digests those variants and outputs a usable table format.
 
 This output table got tricky in the case of the nsl results since so many had multiple variants. I ended up having to do lots of `gedit` manipulation of the file to subset it down to just the non-synonymous variants that occurred in at least two samples. This file is ~600 lines long, so turning it into Supplemental Appendix A.
+
+This helped me get just the variants that occurred in more than one sample. Couldn't do a simple `grep -v "0.036" file.txt` because that gets rid of the tri-allelic sites with one allele occurring in only one sample. So had to do the following:
+
+    grep "0.071\|0.107\|0.143\|0.179\|0.214\|0.250\|0.286\|0.321\|0.357\|0.393\|0.429\|0.464\|0.500\|0.536\|0.571\|0.607\|0.643\|0.679\|0.714\|0.750\|0.786\|0.821\|0.857\|0.893\|0.929\|0.964\|1.000" nonsyn.txt > nonsyn_mults.txt
