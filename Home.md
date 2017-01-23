@@ -47,3 +47,4 @@ I will document my analysis through this wiki. The associated scripts (and resul
 * [snpEff](https://github.com/christianparobek/cambodiaWGS/wiki/snpEff) - Use it to predict SNP functions. Will be useful for subsetting variants for class analysis.
 * [characterizeCoverage](https://github.com/christianparobek/cambodiaWGS/wiki/charCov) - Use `bedtools` to determine percent of genes covered to a certain depth.
 * [resistanceSNPs](https://github.com/christianparobek/cambodiaWGS/wiki/resSNP) - Want to determine the frequency of variants in resistance genes for Pv and Pf.
+* [exonuclease](https://github.com/christianparobek/cambodiaWGS/wiki/exonuc) - Exploring association between CP groups and Chr 13 Exo 415 mutation. 
